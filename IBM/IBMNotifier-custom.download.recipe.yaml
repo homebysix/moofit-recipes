@@ -9,6 +9,10 @@ Input:
   GITHUB_REPO: moofit/ibm-notifier
 
 Process:
+  - Processor: DeprecationWarning
+    Arguments:
+      warning_message: "Consider switching to IBM Notifier recipes in the precursorca-recipes repo. This recipe is deprecated and will be removed in the future."
+
   - Processor: GitHubReleasesInfoProvider
     Arguments:
       asset_regex: IBM.Notifier-%VERSION%.pkg
